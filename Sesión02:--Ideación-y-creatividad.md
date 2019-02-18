@@ -1,0 +1,3 @@
+Después de haber empatizado con los usuarios y definido el problema, es importante tomarse el tiempo para estudiar soluciones novedosas y creativas para solucionarlo. Lo hacemos mediante el proceso de Pensamiento de Diseño o Design Thinking.
+
+En esta sesión aprenderás qué es, para qué sirve y cómo aplicar Design Thinking en el desarrollo de software, enfocándonos en los métodos existentes para llevar a cabo la Ideación.
