@@ -1,0 +1,3 @@
+Cuando hablamos de diseño de experiencia de usuario (UX), hablamos de comprender las motivaciones y deseos de las personas, de esta manera seremos capaces de desarrollar productos digitales que las personas amen usar.
+
+Las Personas, Escenarios, Historias de usuarios y los Journey maps, son métodos fundamentales dentro del proceso de UX que nos ayudan a responder qué necesitan, qué desean y cómo interactúan los usuarios con el producto y negocio, para con ello, encontrar áreas de oportunidad y definir las características que deberá de tener nuestro producto. La empatía y creatividad son competencias clave para aprovechar al máximo estas metodologías y desarrollar productos exitosos.
