@@ -1,0 +1,3 @@
+Sin la claridad sobre el problema que resuelve un producto digital, éste no subsistirá por mucho tiempo. Muchas personas inician un proyecto de desarrollo de software sin conocer la raíz del problema y sin entender a los usuarios finales de la solución, creando sistemas o aplicaciones que generan una mala experiencia de usuario, o que simplemente no sirven.
+
+Conocer y aplicar la metodología de definición del problema y de diseño centrado en el usuario te permitirá desarrollar productos digitales que los usuarios amen usar, reduciendo esfuerzos relacionados con el re-trabajo de desarrollo de código.
