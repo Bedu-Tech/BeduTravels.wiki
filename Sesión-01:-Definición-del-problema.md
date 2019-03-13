@@ -2,22 +2,19 @@ Sin la claridad sobre el problema que resuelve un producto digital, éste no sub
 
 Conocer y aplicar la metodología de definición del problema y de diseño centrado en el usuario te permitirá desarrollar productos digitales que los usuarios amen usar, reduciendo esfuerzos relacionados con el re-trabajo de desarrollo de código.
 
-Itinerario de clase:
-Introducción
-
-Calentamiento
-¿Por qué definir el problema? 20. min
-* El experto explicará a los alumnos la importancia de definir el problema que buscamos solucionar con el sistema que desarrollaremos, las buenas prácticas y que existen diversas herramientas que nos ayudar a definirlo.
-* Se explicará el proyecto de Bedu Travels que es el que seguiremos durante el transcurso del bootcamp.
+Itinerario de actividades:
 
 
 Empatiza 30. min
 
-En este bloque de la clase el experto explicará qué es la empatia y como nos ayuda a poder entender mejor a nuestros usuarios finales
-
 Actividad01 (método por qué, que hace y cómo lo hace)
 10. min
 Durante este slide los alumnos deberán de realizar la actividad marcada arriba, la respuesta viene en la siguiente slide, el resultado puede variar.
+
+Resultado
+
+
+
 
 Actividad02 (Mapa de empatia):
 10. min
