@@ -17,7 +17,7 @@ Durante este slide los alumnos deberán de realizar el método "por qué, qué h
 
 **Resultado**
 
-
+![](https://user-images.githubusercontent.com/33938660/54635319-79eaa680-4a49-11e9-91f8-231ba868d2cd.png)
 
 
 Actividad02 (Mapa de empatia):
