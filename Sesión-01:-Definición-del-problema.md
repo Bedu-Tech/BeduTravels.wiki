@@ -2,24 +2,27 @@ Sin la claridad sobre el problema que resuelve un producto digital, éste no sub
 
 Conocer y aplicar la metodología de definición del problema y de diseño centrado en el usuario te permitirá desarrollar productos digitales que los usuarios amen usar, reduciendo esfuerzos relacionados con el re-trabajo de desarrollo de código.
 
-Itinerario de actividades:
+### Entorno del problema
+
+BEDU Travels es una agencia de viajes con más de 20 años de experiencia en el mercado con buenos resultados hasta hace poco más de 10 años, en las que han visto disminuidos los viajes agendados por sus usuarios
 
 
-Empatiza 30. min
+### Empatiza
+
+**Usuarios**
 
 Actividad01 (método por qué, que hace y cómo lo hace)
 10. min
-Durante este slide los alumnos deberán de realizar la actividad marcada arriba, la respuesta viene en la siguiente slide, el resultado puede variar.
+Durante este slide los alumnos deberán de realizar el método "por qué, qué hace y cómo lo hace" con cada uno de sus usuarios definidos
 
-Resultado
+**Resultado**
 
 
 
 
 Actividad02 (Mapa de empatia):
 10. min
-Durante este slide los alumnos deberán realizar el mapa de empatia de sus usuarios para 
-Universo del problema
+Durante este slide los alumnos deberán realizar el mapa de empatia de sus usuarios. Un recurso que sirve para diseñar el perfil de tu cliente ideal con base en sus sentimientos
 
 
 Benchmarking
