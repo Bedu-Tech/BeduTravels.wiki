@@ -1,9 +1,20 @@
-# PREÁMBULO
+## Índice
+
+* [Preámbulo](#preambulo)
+* [Objetivos](#objetivo)
+* [Alcance 0: Gestión del proyecto](#alcance-0)
+* [Alcance 1: Crea un arreglo de objetos "tours](#alcance-1)
+* [Alcance 2: Crea una variable "usuario"](#alcance-2)
+* [Alcance 3: Crea una variable "usuario"](#alcance-3)
+* [Alcance 4: Crea una variable "usuario"](#alcance-4)
+* [Alcance 5: Crea una variable "usuario"](#alcance-5)
+
+## Preámbulo
 Nuestro equipo empieza a conseguir los primeros tours para nuestra plataforma. 
 
 Decididos en nuestro equipo de desarrollo, empezamos a construir la funcionalidad sobre la búsqueda de tours a partir de la lista con la información de los tours.
 
-# OBJETIVO
+## Objetivo
 Crearemos un programa que busque tours alrededor del mundo.
 
 ## ALCANCE 0: Gestión del proyecto
@@ -242,11 +253,14 @@ const tours = [
 ## ALCANCE 2. Crea una variable de usuario
 
 - Crea una variable "const" con un objeto que incluya los datos del usuario con las siguientes propiedades:
+
+```javascript
 const usuario = {
     nick: "mikenieva",
     nombre: "Miguel",
     apellido: "Nieva"
 }
+```
 
 ## ALCANCE 3. Crea una función "buscarToursPorPais" 
 
@@ -255,25 +269,32 @@ const usuario = {
 
 // searchToursByCountry(data, country)
 
-
+```javascript
 const buscarToursPorPais = (datosTours, datosUsuario) => {
     return 
 }
+```
 
 
 ## ALCANCE 4. Crea una variable "countryForNextVacations" 
 
 - Incluye un String que incluya el país que te gustaría buscar.
 
+```javascript
 const pais = "MEX"
+```
 
 
 ## ALCANCE 5. Invoca "searchToursByCountry" agregando como argumentos "tours" y "countryForNextVacations". 
 
 - Guarda el resultado en una constante llamada "result".
 
+```javascript
 const resultadoBusqueda = buscarToursPorPais(tours, pais)
+```
 
 ## ALCANCE 6. Realiza un console.log() donde indiques cuántos tours encontraste en ese país.
 
+```shell
 console.log(`${usuario.nick} encontró ${resultadoBusqueda.length} tours en  `)
+```javascript
