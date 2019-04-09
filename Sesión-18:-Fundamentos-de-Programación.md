@@ -1,13 +1,14 @@
 # Tabla de Contenido
 
 - [Tabla de Contenido](#tabla-de-contenido)
-    - [Preámbulo](#pre%C3%A1mbulo)
-    - [Objetivos](#objetivos)
-    - [ALCANCE 0: Gestión del proyecto](#alcance-0-gesti%C3%B3n-del-proyecto)
-    - [ALCANCE 1: Diseña el arreglo de objetos "tours"](#alcance-1-dise%C3%B1a-el-arreglo-de-objetos-tours)
-    - [ALCANCE 2. Crea una variable de usuario en `index.js`](#alcance-2-crea-una-variable-de-usuario-en-indexjs)
-    - [ALCANCE 3. Crea una función "searchTours"](#alcance-3-crea-una-funci%C3%B3n-searchtours)
-    - [ALCANCE 4. Indica el nombre del usuario y cuántos tours tiene Colombia (COL)](#alcance-4-indica-el-nombre-del-usuario-y-cu%C3%A1ntos-tours-tiene-colombia-col)
+  
+  - [Preámbulo](#pre%C3%A1mbulo)
+  - [Objetivos](#objetivos)
+  - [ALCANCE 0: Gestión del proyecto](#alcance-0-gesti%C3%B3n-del-proyecto)
+  - [ALCANCE 1: Diseña el arreglo de objetos "tours"](#alcance-1-dise%C3%B1a-el-arreglo-de-objetos-tours)
+  - [ALCANCE 2. Crea una variable de usuario en `index.js`](#alcance-2-crea-una-variable-de-usuario-en-indexjs)
+  - [ALCANCE 3. Crea una función "searchTours"](#alcance-3-crea-una-funci%C3%B3n-searchtours)
+  - [ALCANCE 4. Indica el nombre del usuario y cuántos tours tiene Colombia (COL)](#alcance-4-indica-el-nombre-del-usuario-y-cu%C3%A1ntos-tours-tiene-colombia-col)
 
 ## Preámbulo
 
