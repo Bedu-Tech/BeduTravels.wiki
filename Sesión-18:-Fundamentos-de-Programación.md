@@ -1,7 +1,5 @@
 # Tabla de Contenido
 
-- [Tabla de Contenido](#tabla-de-contenido)
-  
   - [Preámbulo](#pre%C3%A1mbulo)
   - [Objetivos](#objetivos)
   - [ALCANCE 0: Gestión del proyecto](#alcance-0-gesti%C3%B3n-del-proyecto)
