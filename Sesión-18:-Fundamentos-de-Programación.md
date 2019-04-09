@@ -39,7 +39,7 @@ operador: String
 tipoDeTour: String
 visitas: Array
 acomodacionIncluida: Boolean,
-transporteIncluido: true,
+transporteIncluido: Boolean,
 edadMinimaRequerida: Number,
 requisitos: Object
     - depositoUSD: Number,
