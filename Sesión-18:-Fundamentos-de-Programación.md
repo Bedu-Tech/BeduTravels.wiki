@@ -1,13 +1,13 @@
-# Índice
+# Tabla de Contenido
 
-* [Preámbulo](#preambulo)
-* [Objetivos](#objetivos)
-* [Alcance 0: Gestión del proyecto](#alcance-0:-Gestión-del-proyecto)
-* [Alcance 1: Crea un arreglo de objetos "tours](#alcance-1)
-* [Alcance 2: Crea una variable "usuario"](#alcance-2)
-* [Alcance 3: Crea una variable "usuario"](#alcance-3)
-* [Alcance 4: Crea una variable "usuario"](#alcance-4)
-* [Alcance 5: Crea una variable "usuario"](#alcance-5)
+- [Tabla de Contenido](#tabla-de-contenido)
+    - [Preámbulo](#pre%C3%A1mbulo)
+    - [Objetivos](#objetivos)
+    - [ALCANCE 0: Gestión del proyecto](#alcance-0-gesti%C3%B3n-del-proyecto)
+    - [ALCANCE 1: Diseña el arreglo de objetos "tours"](#alcance-1-dise%C3%B1a-el-arreglo-de-objetos-tours)
+    - [ALCANCE 2. Crea una variable de usuario en `index.js`](#alcance-2-crea-una-variable-de-usuario-en-indexjs)
+    - [ALCANCE 3. Crea una función "searchTours"](#alcance-3-crea-una-funci%C3%B3n-searchtours)
+    - [ALCANCE 4. Indica el nombre del usuario y cuántos tours tiene Colombia (COL)](#alcance-4-indica-el-nombre-del-usuario-y-cu%C3%A1ntos-tours-tiene-colombia-col)
 
 ## Preámbulo
 
@@ -29,9 +29,9 @@ Dentro, creamos un issue que vincularemos con un "commit".
 
 ## ALCANCE 1: Diseña el arreglo de objetos "tours"
 
-* Crea un archivo llamado `tours.js`
-  
-* Crea una constante `tours` y asígnale un arreglo de objetos que cumpla con las siguientes propiedades:
+- Crea un archivo llamado `tours.js`
+
+- Crea una constante `tours` y asígnale un arreglo de objetos que cumpla con las siguientes propiedades:
 
 ```javascript
 id: Number
@@ -102,61 +102,48 @@ const tours = [
                 ...
 ```
 
-* Al final de tu archivo, recuerda exportarlo con `module.exports` para abrir disponibilidad de importación.
+- Al final de tu archivo, recuerda exportarlo con `module.exports` para abrir disponibilidad de importación.
 
 ## ALCANCE 2. Crea una variable de usuario en `index.js`
 
-* Crea un archivo llamado `index.js`
+- Crea un archivo llamado `index.js`
 
-* Importa `tours.js` al inicio con `require`
+- Importa `tours.js` al inicio con `require`
 
-* Crea una variable `const` con un objeto que incluya los datos del usuario, con las siguientes propiedades:
+- Crea una variable `const` con un objeto que incluya los datos del usuario, con las siguientes propiedades:
 
 ```javascript
 const usuario = {
-    nick: "mikenieva",
-    nombre: "Miguel",
-    apellido: "Nieva"
-}
+  nick: "mikenieva",
+  nombre: "Miguel",
+  apellido: "Nieva"
+};
 ```
 
 ## ALCANCE 3. Crea una función "searchTours"
 
-* Crea una función en una constante llamada `searchTours`.
+- Crea una función en una constante llamada `searchTours`.
 
-Contendrá como parámetros:
+  - Parámetros:
 
-    - `toursArray`. Un arreglo de objetos que contenga países con sus tours.
-
+    - `toursArray`. Un arreglo de objetos que contenga países con sus tours, (básicamente será tu archivo `tours.js`).
     - `countryString`. Un `string` que incluya la clave del país.
 
-Y deberá retornar:
-
+  - Retorno:
     - Un arreglo de objetos con los tours de ese país en específico.
-
-Dejando como estructura:
 
 ```javascript
 const searchTours = (toursArray, countryString) => {
-    // Aquí tu objetivo será que, dado los dos datos recibidos, busques los tours y retornes un arreglo de objetos con los tours de ese país en específico.
-}
+  // Dado los dos datos recibidos, busques en toursArray y retornes un arreglo de objetos con los tours de ese país en específico.
+};
 
-buscarToursPorPais(tours, "MEX")
-// =>   [
-//          {
-//              tour1  
-//          },
-//          {
-//              tour2
-//          },
-//          {
-//              tour3
-//          }
-//      ]
-
+buscarToursPorPais(tours, "MEX");
+//=>   [{...tour1},{...tour2},{...tour3}]
 ```
 
-## ALCANCE 4. Realiza un console.log() donde indiques el nombre del usuario y cuántos tours tiene Colombia (COL)
+## ALCANCE 4. Indica el nombre del usuario y cuántos tours tiene Colombia (COL)
+
+Para cerrar el ejercicio, realiza un `console.log()` donde generes un `string` el cual indique el nombre del usuario y cuántos tours tiene Colombia, aprovechando tu función anterior.
 
 ```shell
 console.log(`USUARIO encontró X tours en Colombia `)
