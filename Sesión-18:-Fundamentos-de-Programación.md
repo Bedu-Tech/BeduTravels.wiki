@@ -12,7 +12,7 @@
 
 Nuestro equipo empieza a conseguir los primeros tours para nuestra plataforma.
 
-Decididos en nuestro equipo de desarrollo, empezamos a construir la funcionalidad sobre la búsqueda de tours a partir de la lista con la información de los tours.
+Por ello, con nuestro equipo de desarrollo, iniciaremos la funcionalidad sobre la búsqueda de tours a partir de la lista con la información de los tours.
 
 ## Objetivos
 
